@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Andrew Felix Domopoy</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #111;
+      background: #f9f9f9;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    p { line-height: 1.6; }
+
+    .section { margin: 60px 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      padding: 20px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 60px;
+    }
+
+    a { color: #111; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- INTRO -->
+    <section class="section">
+      <h1>Andrew Felix Domopoy</h1>
+      <p>Virtual Assistant specializing in Social Media Management, Data Entry, and Graphics Design. Helping brands stay organized, visible, and consistent online.</p>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card">Social Media Management</div>
+        <div class="card">Content Scheduling</div>
+        <div class="card">Graphics Design</div>
+        <div class="card">Data Entry & Admin Support</div>
+        <div class="card">Lead Generation</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS / EXPERIENCE -->
+    <section class="section">
+      <h2>Projects</h2>
+      <p>• Managed content scheduling for multiple business pages<br>
+         • Created social media graphics and simple brand visuals<br>
+         • Handled admin tasks and accurate data entry for small businesses<br>
+         • Worked with CRM tools for basic lead tracking</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:andrew@example.com">andrew@example.com</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/andrewfelix</a></p>
+    </section>
+
+    <footer>© 2025 Andrew Felix Domopoy</footer>
+  </div>
+</body>
+</html>
